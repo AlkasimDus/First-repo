@@ -4,3 +4,5 @@ My first repo
 This project was created while learning Git in Termux.
 
 Author: Alkasim Dus
+
+i start to learn git
