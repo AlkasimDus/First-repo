@@ -1,1 +1,6 @@
 My first repo
+ # My First Git Project
+
+This project was created while learning Git in Termux.
+
+Author: Alkasim Dus
